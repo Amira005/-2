@@ -1,0 +1,66 @@
+/* Сброс */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fff5f8;
+    color: #5a3e4b;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Кнопки */
+.btn,
+.btn-primary {
+    padding: 10px 22px;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.btn {
+    background-color: #ffffff;
+    border: 1px solid #e8a0bf;
+    color: #d46a92;
+}
+
+.btn:hover {
+    background-color: #ffe0eb;
+}
+
+.btn-primary {
+    background-color: #e8a0bf;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #d46a92;
+}
+
+/* Hero */
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #ffd6e7, #ffeaf3);
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
